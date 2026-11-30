@@ -1,0 +1,4 @@
+[package]
+name = "hookshot-nup-probe"
+version = "2.3.2"
+edition = "2021"
